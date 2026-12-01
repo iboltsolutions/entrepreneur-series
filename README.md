@@ -10,4 +10,4 @@ Free downloads for the **Entrepreneur Series** of Masterclass books on how to op
 
 Each book has its own folder here, with its spreadsheets and printable templates, and its own page. The QR code printed in each book goes straight to that book's page.
 
-© 2026 Rob Turi. Buyers of a book may copy its templates for use in their own business.
+© 2026 Able Solutions. Buyers of a book may copy its templates for use in their own business.
