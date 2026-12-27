@@ -1,3 +1,7 @@
-# Masterclass: Residential Painting: Downloads
+# Entrepreneur Series: Downloads
 
-Upload this folder as `residential-painting/` in the iboltsolutions/entrepreneur-series repo. The QR code in the book points to https://iboltsolutions.github.io/entrepreneur-series/residential-painting/
+Free downloads for the books by iBolt Solutions.
+
+**Site:** https://iboltsolutions.github.io/entrepreneur-series/
+
+Each book has its own folder, with its download page (`index.html`), its printable templates, and any spreadsheets or data files.
